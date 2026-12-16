@@ -1,3 +1,4 @@
 fastapi
 pydantic
 python-multipart - this is installed for the Form
+authlib "passlib[bcrypt]"- fir the JWT verification
